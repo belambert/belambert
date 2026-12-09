@@ -1,6 +1,4 @@
-## Hi, I'm Ben
-
-I work on speech, language, and ML. A few things here that might be useful:
+Speech, language, and ML: libraries, tools, and experiments.
 
 ### Python packages on PyPI
 
