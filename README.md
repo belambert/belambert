@@ -9,7 +9,9 @@ I work on speech, language, and ML. A few things here that might be useful:
 
 ### Lyrics
 
-- [lrc-lyrics](https://github.com/belambert/lrc-lyrics): Time-synced LRC lyrics keyed by Spotify track ID.
+- [lyrics-app](https://github.com/belambert/lyrics-app): Live, time-synced Spotify lyrics with translation.
+- [lrc-bench](https://github.com/belambert/lrc-bench): Benchmark for lyrics alignment.
+- [lyrics-aligner](https://github.com/belambert/lyrics-aligner): Experiments with lyrics-to-audio forced alignment.
 
 ### Robots
 
